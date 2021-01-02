@@ -1,10 +1,12 @@
+## How to update
+
 This describes the steps to update your current version with
 a new build. You must have an ext ernal USB backup device available
 e.g. USB stick 
 
 1) download new image to your PC
 
-# create userdata backup
+### Create userdata backup
 First make sure your display is conncted to HDM1
 Recovery will only show black screen on HDM2
 
@@ -27,7 +29,7 @@ especially if you use an USB boot device
 4) select backup -> select storage -> manually choose backup name -> backup
 5) go back to top level menu -> umount USB device and remove -> Reboot shutdown
 
-# flash new image
+### Flash new image
 Remove boot device from your raspi
 
 6) flash the new image to your boot device by your preferred method
@@ -35,7 +37,7 @@ e.g. dd or balena etcher
 7) mount the new image on your PC and apply the needed changes to
 ALL the config.txt.* files if needed
 
-# boot new image
+### Boot new image
 We now boot the new clean image once just to reboot into recovery
 and restore the backup
 
