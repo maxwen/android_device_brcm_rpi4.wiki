@@ -82,8 +82,10 @@ to your storage device
 
 So something like
 
+[code]
 kpartx -av <image file>
 for partnum [1-3] do
     dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>
 done
+[/code]
 kpart -dv <image file>
