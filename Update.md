@@ -82,8 +82,17 @@ to your storage device
 
 So something like
 
-`kpartx -av <image file>
-for partnum [1-3] do`
-    dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>
-done
-kpart -dv <image file>`
+`kpartx -av <image file>`
+`for partnum [1-3] do``
+    `dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>`
+`done`
+`kpart -dv <image file>`
+
+Obviously this still requires that you are aware to restore your changes
+you made and restore them afterwards - but hey - you are an expert so you already
+know that right? :)
+
+Partition 1 (boot) you might skip anyway cause you only need
+this if kernel and/or ramdisk changes. You can also simply diff the changes in 
+there since its only the config.txt.* files kernel image and overlays and ramdisk
+This can be done manually too to see what changed
