@@ -1,10 +1,27 @@
-## How to update
+# How to update
 
 This describes the steps to update your current version with
 a new build. You must have an ext ernal USB backup device available
 e.g. USB stick 
 
-1) download new image to your PC
+### Preface
+
+Note: In the following the terms recovery and TWRP have the same
+meaning cause there is only TWRP as a recovery
+
+There actually at least two ways of doing an update
+There is a "beginners" way and an "expert" way
+I will layout the beginners way in great detail even if you will
+notice that once you done the steps its not that complicated
+So its a lot of words for just the basic steps of
+
+*) backup your current userdata with TWRP on an USB storage device
+*) connect your boot device to your PC
+*) flash new image to your boot device on your PC
+*) boot new build and reboot into TWRP
+*) resize userdata in TWRP
+*) retsore usedata back made in first step
+*) reboot into ROM
 
 ### Create userdata backup
 First make sure your display is conncted to HDM1
@@ -21,34 +38,34 @@ Especially backup all changes you did to boot partiton config.txt.* files
 make sure you have a backup of those. You need to restore them later
 especially if you use an USB boot device
 
-2) reboot to recovery
+1) reboot to recovery
 - Advanced settings and set boot mode to recovery then reboot
 - press cancel when asked for password
 
-3) insert USB backup device -> mount usb
-4) select backup -> select storage -> manually choose backup name -> backup
-5) go back to top level menu -> umount USB device and remove -> Reboot shutdown
+2) insert USB backup device -> mount usb
+3) select backup -> select storage -> manually choose backup name -> backup
+4) go back to top level menu -> umount USB device and remove -> Reboot shutdown
 
 ### Flash new image
 Remove boot device from your raspi
 
-6) flash the new image to your boot device by your preferred method
+5) flash the new image to your boot device by your preferred method
 e.g. dd or balena etcher
-7) mount the new image on your PC and apply the needed changes to
+6) mount the new image on your PC and apply the needed changes to
 ALL the config.txt.* files if needed
 
 ### Boot new image
 We now boot the new clean image once just to reboot into recovery
 and restore the backup
 
-8) after boot is complete with default settings
+7) after boot is complete with default settings
 do again 2) and reboot into recovery
 
-9) resize userdata parttion using Install -> up on level -> userdata_resize
-10) go back to top level menu and insert your USB backup storage device and mount
-11) select restore -> select storage usb -> select your backup made in 4 -> restore
-12) remove your USB backup device
-13) go back to top level menu and switch boot to rom using Install -> up on level -> switch_boot_rom
-14) select Reboot -> System
-15) hopefully it will boot into the same setup that you had before you started :)
+8) resize userdata parttion using Install -> up on level -> userdata_resize
+9) go back to top level menu and insert your USB backup storage device and mount
+10) select restore -> select storage usb -> select your backup made in 4 -> restore
+11) remove your USB backup device
+12) go back to top level menu and switch boot to rom using Install -> up on level -> switch_boot_rom
+13) select Reboot -> System
+14) hopefully it will boot into the same setup that you had before you started :)
 
