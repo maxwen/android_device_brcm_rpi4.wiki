@@ -10,7 +10,8 @@ Note: In the following the terms recovery and TWRP have the same
 meaning cause there is only TWRP as a recovery
 
 There actually at least two ways of doing an update
-There is a "beginners" way and an "expert" way at the end
+There is a "beginners" way and an "expert" way at the end.
+
 I will layout the beginners way in great detail even if you will
 notice that once you done the steps its not that complicated
 So its a lot of words for just the basic steps of
@@ -20,7 +21,8 @@ So its a lot of words for just the basic steps of
 * flash new image to your boot device on your PC
 * boot new build and reboot into TWRP
 * resize userdata in TWRP
-* restore usedata back made in first step
+* restore use.data back made in first step
+* restore any other changes you have done
 * reboot into ROM
 
 ### Create userdata backup
@@ -28,7 +30,7 @@ First make sure your display is conncted to HDM1
 Recovery will only show black screen on HDM2
 
 If you have changed anything in boot or system or vendor partition
-make sure you have a backup and know how to apply again
+make sure you have a backup and know how to apply again.
 
 Backup is only from userdata partition which contains
 all apps you installed all the config and changes you made in
