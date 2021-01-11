@@ -73,9 +73,9 @@ do again 2) and reboot into recovery
 ## The expert way
 
 PLEASE only continue to read if you know what you are doing!
-The expert way of doing involves kpartx and dd
-If none of those two things mean anything to you you better
-stop reading now :)
+
+The expert way of doing involves kpartx and dd. So if none of those
+two things mean anything to you you better stop reading now :)
 
 You basically mount the image with kpartx and dd the partition images 1,2,3
 to your storage device
