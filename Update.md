@@ -82,12 +82,12 @@ to your storage device
 
 So something like
 
-`kpartx -av <image file><br>
-for partnum [1-3] do <br>
-    dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>`
-<br>
-done<br>
-kpart -dv <image file>`
+`kpartx -av <image file><br>`
+`for partnum [1-3] do <br>`
+    `dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>`
+`<br>`
+`done<br>`
+`kpart -dv <image file>`
 
 Obviously this still requires that you are aware to restore your changes
 you made and restore them afterwards - but hey - you are an expert so you already
