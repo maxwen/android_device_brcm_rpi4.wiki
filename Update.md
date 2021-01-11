@@ -13,7 +13,8 @@ There actually at least two ways of doing an update
 There is a "beginners" way and an "expert" way at the end.
 
 I will layout the beginners way in great detail even if you will
-notice that once you done the steps its not that complicated
+notice that once you done the steps its not that complicated.
+
 So its a lot of words for just the basic steps of
 
 * backup your current userdata with TWRP on an USB storage device
@@ -21,8 +22,8 @@ So its a lot of words for just the basic steps of
 * flash new image to your boot device on your PC
 * boot new build and reboot into TWRP
 * resize userdata in TWRP
-* restore use.data back made in first step
-* restore any other changes you have done
+* restore userdata back made in first step in TWRP
+* restore any other changes you have done in TWRP or on your PC
 * reboot into ROM
 
 ### Create userdata backup
