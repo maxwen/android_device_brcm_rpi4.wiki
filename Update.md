@@ -15,13 +15,13 @@ I will layout the beginners way in great detail even if you will
 notice that once you done the steps its not that complicated
 So its a lot of words for just the basic steps of
 
-*) backup your current userdata with TWRP on an USB storage device
-*) connect your boot device to your PC
-*) flash new image to your boot device on your PC
-*) boot new build and reboot into TWRP
-*) resize userdata in TWRP
-*) retsore usedata back made in first step
-*) reboot into ROM
+* backup your current userdata with TWRP on an USB storage device
+* connect your boot device to your PC
+* flash new image to your boot device on your PC
+* boot new build and reboot into TWRP
+* resize userdata in TWRP
+* restore usedata back made in first step
+* reboot into ROM
 
 ### Create userdata backup
 First make sure your display is conncted to HDM1
