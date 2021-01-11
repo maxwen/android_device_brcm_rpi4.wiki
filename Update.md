@@ -10,7 +10,7 @@ Note: In the following the terms recovery and TWRP have the same
 meaning cause there is only TWRP as a recovery
 
 There actually at least two ways of doing an update
-There is a "beginners" way and an "expert" way
+There is a "beginners" way and an "expert" way at the end
 I will layout the beginners way in great detail even if you will
 notice that once you done the steps its not that complicated
 So its a lot of words for just the basic steps of
@@ -61,6 +61,7 @@ and restore the backup
 7) after boot is complete with default settings
 do again 2) and reboot into recovery
 
+### Resize userdata and restore backup
 8) resize userdata parttion using Install -> up on level -> userdata_resize
 9) go back to top level menu and insert your USB backup storage device and mount
 10) select restore -> select storage usb -> select your backup made in 4 -> restore
@@ -69,3 +70,20 @@ do again 2) and reboot into recovery
 13) select Reboot -> System
 14) hopefully it will boot into the same setup that you had before you started :)
 
+## The expert way
+
+PLEASE only continue to read if you know what you are doing!
+The expert way of doing involves kpartx and dd
+If none of those two things mean anything to you you better
+stop reading now :)
+
+You basically mount the image with kpartx and dd the partition images 1,2,3
+to your storage device
+
+So something like
+
+kpartx -av <image file>
+for partnum [1-3] do
+    dd if=/dev/mapper/loop0p<partnum> of=/dev/<storage device dev><partnum>
+done
+kpart -dv <image file>
